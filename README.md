@@ -3,7 +3,7 @@
 Website hitung mundur untuk peperiksaan Sijil Pelajaran Malaysia (SPM) 2026.
 Static site, hosted di GitHub Pages, dibina secara kolaboratif antara ChatGPT (grafik & reka bentuk visual) dan Claude (logik, data, teknikal).
 
-**Tarikh peperiksaan:** 26 Oktober – 17 Disember 2026
+**Tarikh peperiksaan:** 26 Oktober 2026 – 18 Januari 2027 (sebahagian kertas dijadualkan semula — surat LP 5 Dis 2026)
 **Jumlah kertas:** 29 kertas merentasi 11 subjek
 **Tech stack:** HTML + CSS + Vanilla JS (zero dependencies)
 

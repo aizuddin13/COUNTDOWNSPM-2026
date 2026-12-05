@@ -78,21 +78,25 @@ window.EXAM_DATASETS = {
 
       // ── Matematik ──────────────────────────────────
       { subject: 'Matematik', paper: 'Kertas 1', start: '2026-11-26T08:15:00+08:00' },
-      { subject: 'Matematik', paper: 'Kertas 2', start: '2026-11-26T10:45:00+08:00' },
+      // Dijadualkan semula ke 11 Januari 2027 (surat LP 5 Dis 2026)
+      { subject: 'Matematik', paper: 'Kertas 2', start: '2027-01-11T08:15:00+08:00', end: '2027-01-11T10:45:00+08:00' },
 
       // ── Sejarah ────────────────────────────────────
-      { subject: 'Sejarah', paper: 'Kertas 1', start: '2026-11-30T08:15:00+08:00' },
+      // Kertas 1 dijadualkan semula ke 13 Januari 2027 (surat LP 5 Dis 2026)
+      { subject: 'Sejarah', paper: 'Kertas 1', start: '2027-01-13T08:15:00+08:00', end: '2027-01-13T09:15:00+08:00' },
       { subject: 'Sejarah', paper: 'Kertas 2', start: '2026-11-30T10:30:00+08:00' },
 
       // ── Fizik ──────────────────────────────────────
       { subject: 'Fizik', paper: 'Kertas 3 — Amali', start: '2026-11-16T08:00:00+08:00', tag: 'Amali' },
-      { subject: 'Fizik', paper: 'Kertas 1', start: '2026-12-03T08:15:00+08:00' },
+      // Kertas 1 dijadualkan semula ke 12 Januari 2027 (surat LP 5 Dis 2026)
+      { subject: 'Fizik', paper: 'Kertas 1', start: '2027-01-12T08:15:00+08:00', end: '2027-01-12T09:30:00+08:00' },
       { subject: 'Fizik', paper: 'Kertas 2', start: '2026-12-03T10:30:00+08:00' },
 
       // ── Biologi ────────────────────────────────────
       { subject: 'Biologi', paper: 'Kertas 3 — Amali', start: '2026-11-18T08:00:00+08:00', tag: 'Amali' },
-      { subject: 'Biologi', paper: 'Kertas 1', start: '2026-12-02T08:15:00+08:00' },
-      { subject: 'Biologi', paper: 'Kertas 2', start: '2026-12-02T10:45:00+08:00' },
+      // Kertas 1 & 2 dijadualkan semula ke 18 Januari 2027 (surat LP 5 Dis 2026)
+      { subject: 'Biologi', paper: 'Kertas 1', start: '2027-01-18T08:15:00+08:00', end: '2027-01-18T09:30:00+08:00' },
+      { subject: 'Biologi', paper: 'Kertas 2', start: '2027-01-18T10:45:00+08:00', end: '2027-01-18T13:15:00+08:00' },
 
       // ── Pendidikan Seni Visual ─────────────────────
       { subject: 'Pendidikan Seni Visual', paper: 'Kertas 2 — Ujian Melukis', start: '2026-12-01T08:15:00+08:00', tag: 'Melukis' },
